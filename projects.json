@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Application E-commerce",
+    "description": "Boutique en ligne avec panier et paiement Stripe.",
+    "technologies": ["React", "Node.js", "MongoDB"],
+    "image": "https://via.placeholder.com/400x250",
+    "link": "https://github.com"
+  },
+  {
+    "id": 2,
+    "title": "Blog Personnel",
+    "description": "Plateforme de blog avec système de commentaires.",
+    "technologies": ["Next.js", "Tailwind", "Prisma"],
+    "image": "https://via.placeholder.com/400x250",
+    "link": "https://github.com"
+  },
+  {
+    "id": 3,
+    "title": "Dashboard Analytics",
+    "description": "Tableau de bord interactif pour visualiser des données.",
+    "technologies": ["Vue.js", "Express", "Chart.js"],
+    "image": "https://via.placeholder.com/400x250",
+    "link": "https://github.com"
+  }
+]

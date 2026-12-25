@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#11100f" />
+  <meta name="description" content="Portfolio d'Ariel Nzapanda, étudiant en Mathématiques et Informatique à l'UNIKIN." />
+  <title>Portfolio | Ariel Nzapanda</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a class="logo" href="#about" aria-label="Accueil">
+        <span class="logo-mark">A</span>
+        <span id="brand-name">Ariel Nzapanda</span>
+      </a>
+      <ul>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#testimonials">Témoignages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="status-dot"></span> Étudiant à l'UNIKIN · Math-Info</p>
+        <h1 id="profile-name">Ariel Nzapanda</h1>
+        <p id="profile-title" class="subtitle"></p>
+        <p id="profile-bio" class="hero-bio"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Découvrir mes projets <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#contact">Me contacter</a>
+        </div>
+        <a class="university-link" href="https://www.unikin.ac.cd/" target="_blank" rel="noopener noreferrer">
+          Université de Kinshasa <span aria-hidden="true">↗</span>
+        </a>
+        <div class="social" id="profile-social" aria-label="Réseaux sociaux"></div>
+      </div>
+      <a class="scroll-cue" href="#skills" aria-label="Défiler vers les compétences">
+        <span aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <section id="skills" class="content-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Ce que j'aime faire</p>
+        <h2 class="section-title">Compétences <span>&amp; services</span></h2>
+        <p class="section-intro">Du développement à la guitare, découvrez les domaines dans lesquels je peux vous accompagner.</p>
+      </div>
+      <div id="skills-list" class="skills-grid"></div>
+    </section>
+
+    <section id="stats" class="stats-section" aria-label="Quelques repères">
+      <div class="stats-grid">
+        <article class="stat-card reveal">
+          <p id="stat-projects" class="stat-number">00</p>
+          <p class="stat-label">Projets répertoriés</p>
+        </article>
+        <article class="stat-card reveal">
+          <p id="stat-domains" class="stat-number">00</p>
+          <p class="stat-label">Domaines d'intérêt</p>
+        </article>
+        <article class="stat-card reveal">
+          <p class="stat-number">—</p>
+          <p class="stat-label">Collaborations <span class="stat-note">à renseigner</span></p>
+        </article>
+        <article class="stat-card reveal">
+          <p id="stat-testimonials" class="stat-number">00</p>
+          <p class="stat-label">Témoignages publiés</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="content-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Sélection</p>
+        <h2 class="section-title">Projets <span>&amp; réalisations</span></h2>
+        <p class="section-intro">Quelques projets présentés. Les captures et liens réels pourront être ajoutés au fur et à mesure.</p>
+      </div>
+      <div class="carousel-shell">
+        <button id="projects-prev" class="carousel-arrow" type="button" aria-label="Projet précédent" disabled>
+          <span aria-hidden="true">←</span>
+        </button>
+        <div id="projects-carousel" class="carousel-viewport" role="region" aria-roledescription="carrousel" aria-label="Projets">
+          <div id="projects-list" class="projects-track"></div>
+        </div>
+        <button id="projects-next" class="carousel-arrow" type="button" aria-label="Projet suivant" disabled>
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+      <p id="projects-status" class="carousel-status" aria-live="polite">Chargement des projets...</p>
+    </section>
+
+    <section id="testimonials" class="content-section testimonials-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Ils en parlent</p>
+        <h2 class="section-title">Témoignages <span>&amp; retours</span></h2>
+        <p class="section-intro">Les avis seront publiés ici avec l'accord des personnes concernées.</p>
+      </div>
+      <div class="testimonial-carousel">
+        <button id="testimonials-prev" class="carousel-arrow" type="button" aria-label="Témoignage précédent" disabled>
+          <span aria-hidden="true">←</span>
+        </button>
+        <div id="testimonials-list" class="testimonial-content" aria-live="polite">
+          <div class="empty-state">
+            <span class="empty-state-icon" aria-hidden="true">“</span>
+            <p>Aucun témoignage publié pour le moment.</p>
+            <span>Les retours pourront être ajoutés ici ultérieurement.</span>
+          </div>
+        </div>
+        <button id="testimonials-next" class="carousel-arrow" type="button" aria-label="Témoignage suivant" disabled>
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+      <p id="testimonials-status" class="carousel-status" aria-live="polite">0 témoignage</p>
+    </section>
+
+    <section class="promo-section" aria-labelledby="promo-title">
+      <div class="promo-card reveal">
+        <div>
+          <p class="eyebrow">Une idée en tête ?</p>
+          <h2 id="promo-title">Construisons quelque chose d'intéressant.</h2>
+          <p>Parlons de vos idées, d'un projet ou d'une collaboration.</p>
+        </div>
+        <a class="button button-primary" href="#contact">Entrer en contact <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section id="contact" class="content-section contact-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Restons en contact</p>
+        <h2 class="section-title">Discutons de votre <span>projet</span></h2>
+        <p class="section-intro">Vous pouvez me joindre par téléphone ou sur mes réseaux.</p>
+      </div>
+      <div class="contact-methods">
+        <a id="contact-phone" class="contact-card" href="tel:+2439704866308">
+          <span class="contact-icon" aria-hidden="true">↗</span>
+          <span><small>Téléphone</small><strong>+2439704866308</strong></span>
+        </a>
+        <a id="contact-whatsapp" class="contact-card" href="https://wa.me/2439704866308" target="_blank" rel="noopener noreferrer">
+          <span class="contact-icon" aria-hidden="true">✳</span>
+          <span><small>WhatsApp</small><strong>M'envoyer un message</strong></span>
+        </a>
+        <a id="contact-email" class="contact-card" href="#" hidden>
+          <span class="contact-icon" aria-hidden="true">✉</span>
+          <span><small>E-mail</small><strong id="contact-email-label"></strong></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="logo footer-logo" href="#about">
+        <span class="logo-mark">A</span>
+        <span id="footer-name">Ariel Nzapanda</span>
+      </a>
+      <p>Étudiant en Mathématiques et Informatique à l'UNIKIN.</p>
+      <div id="footer-social" class="footer-social" aria-label="Réseaux sociaux"></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> · Conçu et développé par Ir Mandundu</span>
+      <a href="#about">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
